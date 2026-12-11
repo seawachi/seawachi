@@ -1,6 +1,6 @@
 # Wachirawich Boonsin
 
-about me [link](https://seawachi.seawachi27.workers.dev)
+about me https://seawachi.seawachi27.workers.dev
 
 `2026 - Present` Student at B.Eng., Computer Engineering and Digital Technology Chulalongkorn University, Bangkok, Thailand
 
